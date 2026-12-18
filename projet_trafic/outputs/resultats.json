@@ -1,0 +1,180 @@
+{
+  "validation": {
+    "références": {
+      "Référence : profil (jour, heure)": {
+        "mae": 281.76,
+        "rmse": 447.507,
+        "r2": 0.948
+      },
+      "Référence : persistance (h-1)": {
+        "mae": 588.541,
+        "rmse": 827.452,
+        "r2": 0.822
+      }
+    },
+    "Régression linéaire (sans historique)": {
+      "mae": 1560.103,
+      "rmse": 1787.349,
+      "r2": 0.171
+    },
+    "Random Forest (sans historique)": {
+      "mae": 341.171,
+      "rmse": 478.811,
+      "r2": 0.941
+    },
+    "GBT (sans historique)": {
+      "mae": 296.378,
+      "rmse": 441.672,
+      "r2": 0.949
+    },
+    "Régression linéaire (avec historique)": {
+      "mae": 293.951,
+      "rmse": 407.553,
+      "r2": 0.957
+    },
+    "Random Forest (avec historique)": {
+      "mae": 172.348,
+      "rmse": 261.365,
+      "r2": 0.982
+    },
+    "GBT (avec historique)": {
+      "mae": 178.243,
+      "rmse": 275.07,
+      "r2": 0.98
+    }
+  },
+  "test": {
+    "références": {
+      "Référence : profil (jour, heure)": {
+        "mae": 282.005,
+        "rmse": 492.706,
+        "r2": 0.937
+      },
+      "Référence : persistance (h-1)": {
+        "mae": 590.921,
+        "rmse": 818.671,
+        "r2": 0.827
+      }
+    },
+    "Régression linéaire (sans historique)": {
+      "mae": 1556.042,
+      "rmse": 1771.996,
+      "r2": 0.191
+    },
+    "Random Forest (sans historique)": {
+      "mae": 320.817,
+      "rmse": 477.65,
+      "r2": 0.941
+    },
+    "GBT (sans historique)": {
+      "mae": 248.476,
+      "rmse": 410.795,
+      "r2": 0.957
+    },
+    "Régression linéaire (avec historique)": {
+      "mae": 298.568,
+      "rmse": 425.562,
+      "r2": 0.953
+    },
+    "Random Forest (avec historique)": {
+      "mae": 164.815,
+      "rmse": 255.401,
+      "r2": 0.983
+    },
+    "GBT (avec historique)": {
+      "mae": 166.683,
+      "rmse": 264.213,
+      "r2": 0.982
+    }
+  },
+  "importances": {
+    "lag_168": 0.426,
+    "lag_1": 0.246,
+    "lag_24": 0.156,
+    "hour": 0.101,
+    "lag_2": 0.045,
+    "is_weekend": 0.01,
+    "dow": 0.005,
+    "is_holiday": 0.004,
+    "temp_c": 0.002,
+    "clouds_all": 0.001,
+    "year": 0.001,
+    "month": 0.001,
+    "weather_idx": 0.001,
+    "snow": 0.0,
+    "rain": 0.0
+  },
+  "seuils": [
+    2147.0,
+    4514.0,
+    5814.0
+  ],
+  "température_médiane": 12.400000000000034,
+  "congestion": {
+    "Régression puis seuils": {
+      "exactitude": 0.909,
+      "F1 macro": 0.897,
+      "rappel congestion": 0.801,
+      "précision congestion": 0.884,
+      "matrice": [
+        [
+          2566,
+          134,
+          1,
+          0
+        ],
+        [
+          62,
+          2500,
+          195,
+          0
+        ],
+        [
+          0,
+          123,
+          2081,
+          94
+        ],
+        [
+          0,
+          0,
+          177,
+          714
+        ]
+      ]
+    },
+    "Classifieur Random Forest": {
+      "exactitude": 0.907,
+      "F1 macro": 0.896,
+      "rappel congestion": 0.835,
+      "précision congestion": 0.858,
+      "matrice": [
+        [
+          2592,
+          108,
+          1,
+          0
+        ],
+        [
+          87,
+          2485,
+          184,
+          1
+        ],
+        [
+          0,
+          151,
+          2025,
+          122
+        ],
+        [
+          0,
+          1,
+          146,
+          744
+        ]
+      ]
+    }
+  },
+  "meilleur": "Random Forest"
+}

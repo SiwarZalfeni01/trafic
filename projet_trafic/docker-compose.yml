@@ -1,0 +1,8 @@
+services:
+  trafic:
+    build: .
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./notebooks:/app/notebooks
+      - ./outputs:/app/outputs

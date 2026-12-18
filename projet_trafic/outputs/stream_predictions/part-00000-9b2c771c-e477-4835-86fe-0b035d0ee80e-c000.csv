@@ -1,0 +1,8 @@
+date_time,traffic_volume,prevision,niveau_observe,niveau_prevu,alerte,batch_id
+2018-09-03T18:00:00.000Z,3487,3494.0,Modéré,Modéré,"",3
+2018-09-03T19:00:00.000Z,3006,2965.0,Modéré,Modéré,"",3
+2018-09-03T20:00:00.000Z,2627,2653.0,Modéré,Modéré,"",3
+2018-09-03T21:00:00.000Z,2081,2338.0,Faible,Modéré,"",3
+2018-09-03T22:00:00.000Z,1588,1605.0,Faible,Faible,"",3
+2018-09-03T23:00:00.000Z,1012,1041.0,Faible,Faible,"",3
+2018-09-04T00:00:00.000Z,,615.0,,Faible,"",3

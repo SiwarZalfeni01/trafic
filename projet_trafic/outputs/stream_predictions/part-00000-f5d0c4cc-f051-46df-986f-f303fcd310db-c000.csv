@@ -1,0 +1,8 @@
+date_time,traffic_volume,prevision,niveau_observe,niveau_prevu,alerte,batch_id
+2018-09-04T06:00:00.000Z,5280,5525.0,Élevé,Élevé,"",5
+2018-09-04T07:00:00.000Z,6379,6171.0,Congestion,Congestion,CONGESTION,5
+2018-09-04T08:00:00.000Z,5856,5717.0,Congestion,Élevé,CONGESTION,5
+2018-09-04T09:00:00.000Z,5242,5002.0,Élevé,Élevé,"",5
+2018-09-04T10:00:00.000Z,4403,4480.0,Modéré,Modéré,"",5
+2018-09-04T11:00:00.000Z,4477,4578.0,Modéré,Élevé,"",5
+2018-09-04T12:00:00.000Z,,4725.0,,Élevé,"",5

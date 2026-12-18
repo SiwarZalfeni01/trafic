@@ -1,0 +1,7 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+None,294.67,0.0,0.0,1,Clear,sky is clear,2018-09-05 18:00:00,4426
+None,294.0,0.25,0.0,1,Rain,light rain,2018-09-05 19:00:00,3414
+None,291.96,0.51,0.0,1,Rain,light rain,2018-09-05 20:00:00,3130
+None,289.44,1.02,0.0,40,Rain,moderate rain,2018-09-05 21:00:00,2532
+None,287.97,1.02,0.0,5,Rain,moderate rain,2018-09-05 22:00:00,1629
+None,286.25,2.03,0.0,1,Rain,moderate rain,2018-09-05 23:00:00,993

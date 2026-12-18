@@ -1,0 +1,7 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+None,291.13,0.0,0.0,75,Clouds,broken clouds,2018-09-05 12:00:00,5001
+None,291.96,0.0,0.0,1,Clear,sky is clear,2018-09-05 13:00:00,4781
+None,292.96,0.0,0.0,1,Clear,sky is clear,2018-09-05 14:00:00,4816
+None,294.04,0.0,0.0,75,Clouds,broken clouds,2018-09-05 15:00:00,5661
+None,294.6,0.0,0.0,75,Clouds,broken clouds,2018-09-05 16:00:00,6555
+None,294.79,0.0,0.0,1,Clear,sky is clear,2018-09-05 17:00:00,5938

@@ -1,0 +1,13 @@
+holiday,temp,rain_1h,snow_1h,clouds_all,weather_main,weather_description,date_time,traffic_volume
+None,294.32,0.25,0.0,90,Rain,moderate rain,2018-09-04 00:00:00,528
+None,294.31,0.25,0.0,90,Rain,light rain,2018-09-04 01:00:00,321
+None,294.31,0.25,0.0,90,Mist,mist,2018-09-04 01:00:00,321
+None,294.31,0.25,0.0,90,Drizzle,drizzle,2018-09-04 01:00:00,321
+None,294.27,0.25,0.0,90,Rain,light rain,2018-09-04 02:00:00,254
+None,294.27,0.25,0.0,90,Mist,mist,2018-09-04 02:00:00,254
+None,294.33,0.25,0.0,90,Rain,light rain,2018-09-04 03:00:00,332
+None,294.33,0.25,0.0,90,Rain,light rain,2018-09-04 04:00:00,901
+None,294.28,0.25,0.0,90,Rain,light rain,2018-09-04 05:00:00,2863
+None,294.28,0.25,0.0,90,Mist,mist,2018-09-04 05:00:00,2863
+None,294.28,0.25,0.0,90,Haze,haze,2018-09-04 05:00:00,2863
+None,294.28,0.25,0.0,90,Drizzle,light intensity drizzle,2018-09-04 05:00:00,2863
